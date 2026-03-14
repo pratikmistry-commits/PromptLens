@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 28% 8%;
+  --foreground: 210 28% 95%;
+  --card: 222 24% 12%;
+  --card-foreground: 210 28% 95%;
+  --primary: 155 79% 42%;
+  --primary-foreground: 220 34% 7%;
+  --secondary: 220 20% 19%;
+  --secondary-foreground: 210 24% 92%;
+  --muted: 220 20% 15%;
+  --muted-foreground: 220 14% 67%;
+  --accent: 201 95% 47%;
+  --accent-foreground: 210 25% 96%;
+  --destructive: 0 75% 55%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 16% 24%;
+  --input: 220 16% 24%;
+  --ring: 155 79% 42%;
+  --radius: 0.7rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(41, 182, 246, 0.12), transparent 26%),
+    radial-gradient(circle at 84% 2%, rgba(16, 185, 129, 0.14), transparent 26%),
+    radial-gradient(circle at 50% 120%, rgba(71, 85, 105, 0.3), transparent 40%),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+  font-family: var(--font-display), "Space Grotesk", "Segoe UI", sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.token-heatmap span {
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.token-heatmap span:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
